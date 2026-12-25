@@ -182,4 +182,5 @@ printf("\nThroughput = %.2f processes/unit time\n", throughput);
     printf("\nIdle Time = %d\n", idle);
 
     return 0;
+    //programm end here
 }
